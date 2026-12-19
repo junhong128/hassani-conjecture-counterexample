@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the version of this preliminary computational note that you used."
+title: "A Candidate Counterexample to Hassani’s Conjecture on Primes Between Consecutive Squares"
+authors:
+  - family-names: "Ong"
+    given-names: "JunHong"
+version: "0.1.0"

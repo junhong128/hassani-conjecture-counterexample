@@ -1,0 +1,14 @@
+Two open intervals between the squares of consecutive positive integers.
+Target statements: upper inequality of Note 1, page 298 of
+https://www.math.nthu.edu.tw/~amen/2009/081129-1.pdf#page=2
+and Conjecture 1, page 1 of
+https://arxiv.org/pdf/math/0607096v1#page=1
+
+The counterexample data below arise from this computational search
+and do not appear in the cited papers.
+
+n       n^2         (n+1)^2     primes   applicable text
+3       9           16          2        journal
+23515   552955225   553002256   2458     journal and preprint
+
+Exclude both endpoints. Use natural logarithms.

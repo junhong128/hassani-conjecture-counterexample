@@ -1,0 +1,5 @@
+Control: F(5) = 2 and 3 < U(5) < 4.
+n=3 (journal only)  interval=(9, 16)
+Predicted F < U  1.78821457154 < U < 1.78821457155  counted F=2 > U
+n=23515 (journal and preprint)  interval=(552955225, 553002256)
+Predicted F < U  2454.15331185155 < U < 2454.15331185156  counted F=2458 > U

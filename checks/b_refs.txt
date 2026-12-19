@@ -1,0 +1,20 @@
+pi(10) = 4 (reference 4) ok
+pi(100) = 25 (reference 25) ok
+pi(1000) = 168 (reference 168) ok
+pi(10000) = 1229 (reference 1229) ok
+pi(100000) = 9592 (reference 9592) ok
+pi(1000000) = 78498 (reference 78498) ok
+pi(10000000) = 664579 (reference 664579) ok
+pi(100000000) = 5761455 (reference 5761455) ok
+pi(1000000000) = 50847534 (reference 50847534) ok
+BPSW vs trial division on 0..20000: mismatches 0 []
+BPSW on known base-2 strong pseudoprimes / Carmichael numbers: wrongly prime = []
+F(1..10) lucy == bpsw == hand list: checked
+R(5) in [3.511984927962, 3.511984927962] width 6.50e-43; float 3.511985
+R(6) in [4.416818392493, 4.416818392493] width 7.30e-43; float 4.416818
+R(10000) in [1215.192278874203, 1215.192278874203] width 1.00e-37; float 1215.192279
+R(23515) in [2454.153311851556, 2454.153311851556] width 2.30e-36; float 2454.153312
+R(100000) in [8632.580114591695, 8632.580114591695] width 3.10e-35; float 8632.580115
+R(1000000) in [70264.019721847446, 70264.019721847446] width 2.20e-33; float 70264.019718
+R(4) rejected (outside n >= 5)
+REFS PASS

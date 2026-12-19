@@ -1,0 +1,4 @@
+n=5  trial count=2  floor(10^11 U)=351198492796
+n=3  trial count=2  floor(10^11 U)=178821457154
+Primes: [11, 13]
+n=23515  trial count=2458  floor(10^11 U)=245415331185155
